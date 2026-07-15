@@ -1,0 +1,27 @@
+{
+  "name": "schema-guard",
+  "version": "1.0.0",
+  "description": "CI/CD guard that validates SQL DDL schemas against OpenAPI 3.0 specifications, catching breaking changes before they reach production.",
+  "type": "module",
+  "main": "index.js",
+  "bin": {
+    "schema-guard": "./index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "test": "node index.js --schema samples/schema.sql --openapi samples/openapi.json"
+  },
+  "keywords": [
+    "sql",
+    "openapi",
+    "schema",
+    "validation",
+    "ci-cd",
+    "devops"
+  ],
+  "license": "MIT",
+  "dependencies": {}
+}
